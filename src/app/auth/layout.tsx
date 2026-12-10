@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Brain } from "lucide-react";
 
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
@@ -13,7 +12,7 @@ export default async function AuthLayout() {
 			<div className="w-full lg:w-1/2 bg-gray-900 p-8 flex flex-col justify-between">
 				<div className="relative h-full w-full">
 					{/* Logo */}
-					<div className="flex items-center space-x-2p">
+					<div className="flex items-center space-x-2">
 						<div className="w-8 h-8 bg-violet-600 rounded-lg flex items-center justify-center">
 							<Brain className="w-5 h-5 text-white" />
 						</div>
@@ -63,13 +62,8 @@ export default async function AuthLayout() {
 
 						<div className="mt-6 text-center">
 							<p className="text-gray-400 text-sm">
-								Don&apos;t have an account?{" "}
-								<Link
-									href="/auth/signup"
-									className="text-violet-400 hover:text-violet-300 font-medium"
-								>
-									Sign Up Now
-								</Link>
+								New here? Continuing with Google creates your
+								account.
 							</p>
 						</div>
 					</div>
@@ -78,21 +72,8 @@ export default async function AuthLayout() {
 				{/* Footer */}
 				<div className="mt-12 text-center text-xs text-gray-500">
 					<p>
-						By continuing, you agree to InsAight&apos;s{" "}
-						<Link
-							href="/terms"
-							className="text-gray-400 hover:text-white"
-						>
-							Terms of Service
-						</Link>{" "}
-						and{" "}
-						<Link
-							href="/privacy"
-							className="text-gray-400 hover:text-white"
-						>
-							Privacy Policy
-						</Link>
-						, and to receive periodic emails with updates.
+						By continuing, you sign in with Google and grant
+						read-only access to your YouTube account.
 					</p>
 				</div>
 			</div>

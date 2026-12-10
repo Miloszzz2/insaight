@@ -3,7 +3,6 @@ import { createClient } from "@/utils/supabase/server";
 
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
-import { toast } from "sonner";
 
 export default async function signOut() {
 	const supabase = await createClient();
@@ -14,11 +13,9 @@ export default async function signOut() {
 	if (user) {
 		const { error: signOutError } = await supabase.auth.signOut();
 		if (signOutError) {
-			// Log error only in development
-			if (process.env.NODE_ENV === 'development') {
-				console.log(signOutError);
+			if (process.env.NODE_ENV === "development") {
+				console.error(signOutError);
 			}
-			toast.error("Sign out failed");
 			redirect("/auth");
 		}
 	}
