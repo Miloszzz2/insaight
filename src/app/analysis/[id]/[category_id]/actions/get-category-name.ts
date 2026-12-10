@@ -4,7 +4,6 @@ import { createClient } from "@/utils/supabase/server";
 
 export async function getCategoryName(category_id: string): Promise<string> {
 	const supabase = await createClient();
-	//TODO handle this error
 
 	const { data, error } = await supabase
 		.from("comment_groups")

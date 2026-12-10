@@ -29,7 +29,7 @@ export default function LandingPage() {
 			icon: "🔒",
 			title: "Secure & Private",
 			description:
-				"Your data stays safe with us - we never share or store your personal information",
+				"Sign in with Google. Comments are stored in your Supabase project so you can reopen an analysis.",
 		},
 	];
 	return (
@@ -41,7 +41,7 @@ export default function LandingPage() {
 				<div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 					<div className="text-center mb-16">
 						<h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-							Why Creators Love CommentAI
+							Why creators use InsAight
 						</h2>
 						<p className="text-xl text-gray-600 max-w-2xl mx-auto">
 							Powerful features designed to help you understand your
@@ -87,8 +87,8 @@ export default function LandingPage() {
 						className="text-xl text-violet-100 mb-8 animate-fade-in-up"
 						style={{ animationDelay: "0.2s" }}
 					>
-						Join thousands of creators who are already using CommentAI to
-						grow their channels
+						Group a video&apos;s comments by topic and sentiment, then
+						read the feedback that matters
 					</p>
 					<div
 						className="animate-fade-in-up"
@@ -120,7 +120,7 @@ export default function LandingPage() {
 							creation
 						</p>
 						<div className="text-sm text-gray-500">
-							© 2025 InsAight. All rights reserved.
+							© 2026 InsAight. All rights reserved.
 						</div>
 					</div>
 				</div>
