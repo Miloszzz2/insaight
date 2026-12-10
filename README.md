@@ -4,11 +4,6 @@ InsAight helps YouTube creators read a video's comments without scrolling the wh
 
 ## Demo
 
-> **Placeholder — demo not added yet.**
->
-> When a live demo or a short GIF exists, put it here. Do not invent a URL.
->
-> `<!-- DEMO: paste a link or GIF markdown on the next line -->`
 
 ![InsAight analysis view](https://github.com/user-attachments/assets/c3087952-f31b-4a3e-b8d7-73aa6ab5379f)
 
